@@ -2,10 +2,8 @@
 
 ## WalletConnect, Mobile Deep Link
 ### Connect
-```import WalletConnect from '@walletconnect/client';
-import CosmostationQRCodeModal from './modal';
-import { payloadId } from '@walletconnect/utils';
-
+init
+```
 export async function connect() {
   const connector = new WalletConnect({
     bridge: 'https://bridge.walletconnect.org',
@@ -16,9 +14,25 @@ export async function connect() {
   if (connector.connected) {
     await connector.killSession();
   }
+
   await connector.createSession();
+  
   return connector;
 }
+```
+example
+```
+const connect = async () => {
+  const connector = await keplrWalletConnect.connect();
+  setConnector(connector);
+  connector.on("connect", (error, payload) => {
+    if (error) {
+      setConnected(false);
+      throw error;
+    }
+    setConnected(true);
+  });
+};
 ```
 
 ### Enable
