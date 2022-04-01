@@ -1,7 +1,7 @@
 # Cosmostation WalletConnect, Extension Guide
 
 ## WalletConnect, Mobile Deep Link
-### Prepare
+### Connect
 ```import WalletConnect from '@walletconnect/client';
 import CosmostationQRCodeModal from './modal';
 import { payloadId } from '@walletconnect/utils';
@@ -131,7 +131,7 @@ connector.sendCustomRequest(request)
 
 
 ## Extension
-### Prepare
+### Connect
 ```
 import { isInstalled } from 'cosmostation-chrome-extension-client';
 import { addChain, requestAccount, signAmino, supportedChainNames } from 'cosmostation-chrome-extension-client/tendermint';
