@@ -137,6 +137,7 @@ import { InstallError, tendermint } from '@cosmostation/extension-client';
       setExtensionConnected(false);
     }
   }, []);
+```
 
 ### Enable
 ```
@@ -166,7 +167,9 @@ import { InstallError, tendermint } from '@cosmostation/extension-client';
 ```
 
 ### Sign Amino
+
 ```
+
   const extensionSend = useCallback(async () => {
     if (extensionAddress) {
       const address = extensionAddress;
@@ -209,4 +212,5 @@ import { InstallError, tendermint } from '@cosmostation/extension-client';
       })
     }
   }, [extensionAddress, extensionConnector]);
+
 ```
